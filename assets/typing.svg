@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="48" viewBox="0 0 840 48" role="img" aria-labelledby="t">
+<title id="t">Building technology from hardware to software.</title>
+<defs><clipPath id="reveal"><rect x="0" y="0" width="0" height="48"><animate attributeName="width" values="0;840;840" keyTimes="0;.63;1" dur="4s" fill="freeze"/></rect></clipPath></defs>
+<rect x="1" y="1" width="838" height="46" rx="9" fill="#102335" stroke="#28505e"/>
+<circle cx="24" cy="24" r="4" fill="#71e3c7"/>
+<g clip-path="url(#reveal)"><text x="40" y="30" fill="#b4f2e3" font-family="monospace" font-size="19">Building technology from hardware to software.</text></g>
+</svg>

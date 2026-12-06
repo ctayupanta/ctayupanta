@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Christian Tayupanta — Mechatronics Engineer</title><desc id="desc">Technology banner with circuit traces and engineering graphics.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080f1b"/><stop offset=".65" stop-color="#102337"/><stop offset="1" stop-color="#103c43"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#48d6e0"/><stop offset="1" stop-color="#83e8bb"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#7faac3" stroke-opacity=".085"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#22c5be" stop-opacity=".2"/><stop offset="1" stop-color="#22c5be" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="328" rx="20" fill="url(#bg)" stroke="#28505e" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="326" rx="19" fill="url(#grid)"/>
+<ellipse cx="1020" cy="162" rx="230" ry="153" fill="url(#glow)"/>
+<g stroke="#3c8d99" fill="none" stroke-width="1.5" opacity=".55">
+<path d="M0 50H106L144 88H198 M0 80H85L116 111H166 M0 257H76L112 221H166 M0 284H112L145 251H206 M1200 39H1118L1083 74H1055 M1200 68H1150L1116 102H1086 M1200 266H1131L1091 226H1060 M1200 293H1100L1061 254H1015"/>
+<g fill="#61d4cc"><circle cx="198" cy="88" r="4"/><circle cx="166" cy="111" r="3"/><circle cx="166" cy="221" r="3"/><circle cx="206" cy="251" r="4"/><circle cx="1055" cy="74" r="4"/><circle cx="1086" cy="102" r="3"/><circle cx="1060" cy="226" r="3"/><circle cx="1015" cy="254" r="4"/></g>
+</g>
+<g transform="translate(970 160)" fill="none" stroke="#68d9ce" opacity=".74">
+<circle r="87" stroke-dasharray="2 7"/><circle r="70" stroke-opacity=".6"/><circle r="53" stroke-dasharray="21 8" stroke-width="2"/><path d="M-105 0H-77M77 0H105M0 -105V-77M0 77V105" stroke-width="1.5"/>
+<rect x="-32" y="-32" width="64" height="64" rx="7" fill="#112c38" stroke-width="2"/><rect x="-19" y="-19" width="38" height="38" rx="3" stroke-opacity=".6"/>
+<path d="M-23 -32V-43M-8 -32V-43M8 -32V-43M23 -32V-43M-23 32V43M-8 32V43M8 32V43M23 32V43M-32 -23H-43M-32 -8H-43M-32 8H-43M-32 23H-43M32 -23H43M32 -8H43M32 8H43M32 23H43" stroke-width="2"/>
+<path d="M-11 3L-3 11 13 -9" stroke="#a0f1d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="72" y="59" width="7" height="7" rx="2" fill="#72e3cc"/><text x="91" y="67" font-size="14" letter-spacing="3.3" fill="#86e5d8" font-weight="bold">ENGINEERING / TECHNOLOGY</text>
+<text x="69" y="130" font-size="57" font-weight="bold" letter-spacing="-1.8" fill="#f0f6fc">Christian Tayupanta</text>
+<text x="73" y="174" font-size="30" font-weight="normal" fill="#b9d6e4">Mechatronics Engineer</text>
+<rect x="73" y="196" width="106" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="73" y="230" font-size="18" fill="#a6c3d1">Robotics  ·  Embedded Systems  ·  Hardware Design</text>
+<text x="73" y="255" font-size="18" fill="#a6c3d1">Mechanical Engineering  ·  IoT  ·  Computer Vision</text>
+<text x="73" y="293" font-size="12" letter-spacing="2.8" fill="#77c8c6">ECUADOR</text>
+<text x="970" y="289" font-size="11" letter-spacing="2" text-anchor="middle" fill="#86b7bc">HARDWARE + SOFTWARE</text>
+</g></svg>
