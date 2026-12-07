@@ -79,11 +79,15 @@ Industrial interfaces, embedded communication and IoT connectivity.
 
 ## GitHub activity
 
-<div align="center">
-  <a href="https://github.com/ctayupanta?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=ctayupanta&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;rank_icon=github" alt="GitHub activity statistics" width="49%" /></a>
-  <a href="https://github.com/ctayupanta?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ctayupanta&amp;layout=compact&amp;hide_border=true&amp;theme=transparent" alt="Languages used in public repositories" width="39%" /></a>
-</div>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ctayupanta&amp;theme=github_dark" alt="GitHub activity statistics" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ctayupanta&amp;theme=github_dark" alt="Languages used in public repositories" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ctayupanta&amp;theme=github_dark" alt="GitHub contribution history" />
+</p>
+
+<p align="center">
   <sub>Design. Build. Integrate. Iterate.</sub>
-</div>
+</p>
