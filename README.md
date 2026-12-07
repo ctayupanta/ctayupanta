@@ -4,6 +4,7 @@
   <img src="assets/typing.svg" alt="Building technology from hardware to software" width="84%" />
   <br /><br />
   <a href="https://www.linkedin.com/in/ctayupanta/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/elingetayu/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
   <a href="https://www.youtube.com/@elingetayu"><img src="https://img.shields.io/badge/YouTube-CB2027?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
   <a href="https://www.tayulabs.com/"><img src="https://img.shields.io/badge/Website-146C67?style=for-the-badge" alt="Website" /></a>
 </div>
